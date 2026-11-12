@@ -1,5 +1,5 @@
 ```
-OS: Devuan
-WM: xfce
+OS: Void
+WM: dwm
 ED: Emacs
 ```
