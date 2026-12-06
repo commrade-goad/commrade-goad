@@ -1,5 +1,4 @@
 ```
-OS: Void
-WM: dwm
+OS: debian
 ED: Emacs
 ```
